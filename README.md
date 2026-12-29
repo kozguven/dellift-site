@@ -9,7 +9,7 @@ Forklift ve istif makinaları firması DELLIFT'in web sitesi + yönetim paneli (
   kataloglar (PDF, kapak otomatik), banner, kategori, marka, SSS, sayfa metinleri, firma bilgileri, gelen talepler.
   Her kayıtta `veri/yedek/` altına yedek (son 40). Şifre: tek kullanımlık bağlantı / "Şifremi unuttum" → info@dellift.com.tr.
 - Form (`gonder.php`): e-posta + panelde "Gelen talepler" (`veri/mesajlar.json`).
-- Footer'da Webizmo bağlantısı ("yazılım firması istanbul").
+- Footer'da Webizmo bağlantısı (metin "Webizmo"; 29.12.2026'da "yazılım firması istanbul" yerine, canlıda).
 - `araclar/build.py` + `veri.py` artık arşiv; `site/` eski statik sürüm. GitHub Pages önizlemesi 01.11.2026 kapatıldı.
 
 ## Yerel deneme
