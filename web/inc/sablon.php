@@ -79,7 +79,7 @@ $govde
 <div><h4>Ürünler</h4><ul>$kat_li</ul></div>
 <div><h4>İletişim</h4><ul><li><a href="tel:$telu">$tel</a></li><li><a href="mailto:$ep">$ep</a></li><li>{$e(F('adres'))}</li><li><a href="/kvkk">KVKK Aydınlatma Metni</a></li></ul></div>
 </div>
-<div class="telif"><span>© $yil {$e(F('unvan'))}. Tüm hakları saklıdır.</span><span><a href="/kvkk">KVKK</a> · <a href="/sitemap.xml">Site haritası</a> · <a href="https://webizmo.tr" target="_blank" rel="noopener">yazılım firması istanbul</a></span></div>
+<div class="telif"><span>© $yil {$e(F('unvan'))}. Tüm hakları saklıdır.</span><span><a href="/kvkk">KVKK</a> · <a href="/sitemap.xml">Site haritası</a> · <a href="https://webizmo.tr" target="_blank" rel="noopener">Webizmo</a></span></div>
 </div></footer>
 <a class="wa-sabit" href="{$e($wa('Merhaba, forklift hakkında bilgi almak istiyorum.'))}" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">{$I['wa']}</a>
 <a class="ara-sabit" href="tel:$telu" aria-label="Hemen arayın">{$I['tel']}</a>
